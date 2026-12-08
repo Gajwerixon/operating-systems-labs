@@ -151,8 +151,8 @@ Current implementation progress:
 - [x] Service process creation.
 - [x] Basic client element submission.
 - [x] Basic element retrieval and processing by the service process.
-- [ ] Retrieving processed elements by clients.
-- [ ] Complete synchronization of element submission and result retrieval.
+- [X] Retrieving processed elements by clients.
+- [X] Complete synchronization of element submission and result retrieval.
 - [ ] Correct termination of all processes.
 - [ ] Correctness and performance tests with a large number of elements.
 - [ ] Comparison of program behavior with and without synchronization.
